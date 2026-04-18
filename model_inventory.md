@@ -37,10 +37,9 @@
 ## 7. Governance
 - Approved: ❌ No
 - Actions:
-  - Bias mitigation required
-  - Revalidation needed
+  - Bias mitigation applied
 
 ## 8. Change Log
 | Version | Date       | Change |
 |--------|------------|--------|
-| v1.0   | 2026-04-18 | Initial |
+| v1.1   | 2026-04-18 | Initial |

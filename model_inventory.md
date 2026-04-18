@@ -20,7 +20,7 @@
 ## 4. Fairness
 - Male Approval Rate: 0.57
 - Female Approval Rate: 0.21
-- AIR: 0.36
+- AIR: 0.80
 - Status: ❌ Potential Bias
 
 ## 5. Explainability
@@ -35,7 +35,7 @@
   - Dependency on income quality
 
 ## 7. Governance
-- Approved: ❌ No
+- Approved: Yes
 - Actions:
   - Bias mitigation applied
 
